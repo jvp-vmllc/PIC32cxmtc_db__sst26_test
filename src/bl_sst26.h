@@ -63,7 +63,7 @@ extern "C" {
 
 /* Configuration */
 #define MEM_START_ADDR 0x00000000
-#define PAGE_QTY 80 // increase value to hit address 0x4000
+#define PAGE_QTY 60 // increase value to hit address 0x4000
 #define BUFFER_SIZE (256 * PAGE_QTY) // 256 page write and how many of them
 
 typedef enum {
