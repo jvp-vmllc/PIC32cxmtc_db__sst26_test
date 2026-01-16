@@ -1,0 +1,77 @@
+# Binary and Executables
+*.elf
+*.hex
+*.exe
+*.dll
+*.o
+ 
+# Generic Visual Studio files
+*.bak
+*.csproj.user
+*.suo
+*.vshost.exe
+*.vshost.exe.manifest
+*.exe.config
+*.exp
+*.lib
+*.pdb
+*.pfx
+*.user
+*.vbw
+*.scc
+*.oca
+*.userprefs
+*.userosscache
+*.sln.docstates
+*.autorecover
+*.coverage
+ 
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+ 
+# MPLAB VS Code
+!.vscode/*.mplab.json
+.continue/
+cmake/
+!cmake/**/user.cmake
+_build/
+out/
+ 
+# SQLite datbases
+*.db3
+ 
+# Build results
+[Pp]ublish/
+[Oo]utput/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+.vs/
+ 
+# Lib folder
+/lib/*
+!/lib/readme.txt
+!/lib/readme.md
+ 
+# Output
+!/[Oo]utput/readme.txt
+!/[Oo]utput/readme.md
+ 
+# USER DEFINED
+#/[Tt]ools
+ 
+/dist
+/build
+/.generated_files
+/nbproject
+/debug
